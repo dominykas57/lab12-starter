@@ -52,7 +52,7 @@ spec:
       automountServiceAccountToken: true
       containers:
         - name: lab12-web
-          image: acrlab12h6ggqqibrqmuw.azurecr.io/lab12-web:v1
+          image: acrlab12h6ggqqibrqmuw.azurecr.io/lab12-web:v2
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
