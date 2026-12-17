@@ -58,7 +58,7 @@ spec:
             - containerPort: 8080
           env:
             - name: APP_OWNER
-              value: "VARDAS_PAVARDE"
+              value: "Dominykas Daukutis"
             - name: APP_TITLE
               value: "Mano AKS laboratorija"
             - name: APP_COLOR
