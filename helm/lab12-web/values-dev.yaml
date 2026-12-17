@@ -2,7 +2,7 @@
 # DEV inherits the v2 image and author from values.yaml.
 app:
   title: LAB12 - Development
-  color: "#2563eb"
+  color: "#dc2626"
 
 hpa:
   minReplicas: 1
