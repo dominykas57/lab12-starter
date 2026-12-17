@@ -62,7 +62,7 @@ spec:
             - name: APP_TITLE
               value: "Dominyko AKS laboratorija"
             - name: APP_COLOR
-              value: "#0f766e"
+              value: "#f59e0b"
             - name: POD_NAME
               valueFrom:
                 fieldRef:
