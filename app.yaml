@@ -60,9 +60,9 @@ spec:
             - name: APP_OWNER
               value: "Dominykas Daukutis"
             - name: APP_TITLE
-              value: "Mano AKS laboratorija"
+              value: "Dominyko AKS laboratorija"
             - name: APP_COLOR
-              value: "#2563eb"
+              value: "#0f766e"
             - name: POD_NAME
               valueFrom:
                 fieldRef:
